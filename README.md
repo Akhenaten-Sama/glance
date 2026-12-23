@@ -48,3 +48,6 @@ it looks, set `export GLANCE_ROOTS=~/code:~/Documents/work`.
 The folder has to stay where it is, since `~/.zshrc` loads it from here.
 
 Settings, placed before the `source` line: `GLANCE_MAX` (commands kept, default 10000), `GLANCE_LOG` (file).
+
+## License
+[MIT](LICENSE)
