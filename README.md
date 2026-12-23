@@ -9,6 +9,8 @@ parts are pure zsh; the optional dashboard is a single program built with Go and
 ❯ git push origin main
 ```
 
+![The Glance dashboard: projects on the left, changed files and command history on the right](docs/dashboard.png)
+
 ## Prompt
 - Branch, `●` changed files, `↑↓` commits ahead/behind upstream (as of the last fetch)
 - Node version, only inside Node projects; red when it doesn't match `.nvmrc` or `.node-version`
@@ -44,6 +46,7 @@ it looks, set `export GLANCE_ROOTS=~/code:~/Documents/work`.
 ./install.sh --uninstall  # removes it
 ./tests/run.zsh           # tests the shell part and the dashboard end to end
 (cd dashboard && go test ./...)  # tests the dashboard's code
+./docs/screenshot.sh      # redraws the screenshot from demo projects
 ```
 The folder has to stay where it is, since `~/.zshrc` loads it from here.
 
